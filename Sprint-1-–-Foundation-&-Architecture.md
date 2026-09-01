@@ -26,22 +26,16 @@ Commit will use the git [conventional commits](<https://www.conventionalcommits.
 Branch named beside main, dev will have the format <scope>/<change>.
 
 
-The project will have a clear CI and quality processes see more in the related [part](<https://github.com/EpitechPGE45-2026/G-ING-900-PAR-9-1-legacy-9/wiki/Sprint-1-%E2%80%93-Foundation-%26-Architecture/_edit#establish-the-ci-and-quality-processes>). 
-
-
 ### 4. Define and implement your target architecture;
-The frontend and backend will be separated which will help to have the code more organized, 
-- organized
-- less interconnect
-- 
+The frontend and backend will be separated which will help to have the code more organized, and allow the application to scale far more easier?
+Communication will be with a REST API and web-socket for event management.
+Dependencies will be handle by npm.
+We keep the two database but used with interface.
+
 
 ### 5. Establish a working end-to-end application flow;
 All route will be blocked by default if the user isn't authenticated, except auth route.
 A docker compose will be set-up as production environment that allow to easily deploy or test locally.
-
-
-
-Each part of the app will mainly communicate with websocket see the next [part](>https://github.com/EpitechPGE45-2026/G-ING-900-PAR-9-1-legacy-9/wiki/Sprint-1-%E2%80%93-Foundation-%26-Architecture/_edit#introduce-the-foundations-of-your-event-driven-architecture>) for more information.
 
 
 ### 6. Introduce the foundations of your event-driven architecture;
