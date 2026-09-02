@@ -1,19 +1,5 @@
 ### 1. Understand the existing application;
-[Base project](<https://github.com/docker/getting-started-app>)
-The project is based on a old docker tutorial to create your first Docker image.
-
-This application is made with web technology.
-Its mostly using pure JavaScript, using CommonJS module.
-The frontend and the backend aren't separated
-
-Multiple JS libraries are imported as raw file in the codebase ([Babel](<https://babeljs.io/>)/[React](<https://react.dev/>))
-The CSS as the same issues `bootstrap.min.css` and `font-awesome/`.
-
-The API as two implementation for two different DB SQLite, MySQL.
-It was properly write to prevent hacking (SQL injection).
-There also has simple test made, to check if the function of the API work.
-
-There is no deployement setup done (only a base .dockerignore).
+See the full [[Code Review]] of the existing application.
 
 
 ### 2. Turn the requirements into a usable backlog;
@@ -52,5 +38,3 @@ We also have a Github Action that run on every change for a pull request to main
 Put dev has the default branch.
 Set rules on the branch main to only be able to add change with a pull request from dev.
 Create Github Action to deployed (produce the required build artifacts/Docker image) when change made to main.
-
-

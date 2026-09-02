@@ -18,11 +18,14 @@
 - No healthcheck, no way to know if the app stopped working
 - No script in `package.json` to run the app
 - Lack of tests: nothing for the frontend, only one basic check per API function
-- No continuous integration or deployment (CI/CD)
+- No continuous integration or deployment (CI/CD), no Dockerfile, no compose — only a base `.dockerignore`
+- CommonJS modules: codebase uses CJS, not ESM.
 
 ### Backend
 
 > Path: `src/persistence`, `src/routes`
+
+- SQL injection already handled — queries are parameterized / injection-safe.
 
 - No input validation
 - No error handling: needs middleware and a logger
@@ -53,3 +56,4 @@
 - `items` set as a dependency for every callback, making the memoization useless
 - Inputs have no max length and are not trimmed before being sent to the API
 - `item ${item.completed && 'completed'}` renders `item false` when the condition is false
+- Vendored CSS — bootstrap.min.css and font-awesome/ committed as raw files, same dependency-management problem as the raw JS libs. Review only calls out JS.
