@@ -53,12 +53,8 @@ Pin Node and npm via `engines` in `package.json` and an `.nvmrc`.
 
 
 ### 4. Define and implement your target architecture;
-The frontend and backend will be separated which will help to have the code more organized, and allow the application to scale far more easier?
-Communication will be with a REST API and web-socket for event management.
-Dependencies will be handle by npm.
-We keep the two database but used with interface.
-
-
+The target architecture is a **frontend/backend separation** with event-driven communication.
+see full description in the page [Architecture](https://github.com/EpitechPGE45-2026/G-ING-900-PAR-9-1-legacy-9/wiki/Sprint-1-%E2%80%93-Architecture)
 
  
 
