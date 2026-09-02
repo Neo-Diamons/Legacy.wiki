@@ -3,7 +3,7 @@ See the full [[Code Review]] of the existing application.
 
 
 ### 2. Turn the requirements into a usable backlog;
-[Github Project](<https://github.com/orgs/EpitechPGE45-2026/projects/7>)
+The backlog is tracked on the [GitHub Project board](<https://github.com/orgs/EpitechPGE45-2026/projects/7>).
 
 
 ### 3. Establish your development conventions;
