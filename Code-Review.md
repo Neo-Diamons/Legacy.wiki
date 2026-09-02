@@ -2,9 +2,9 @@
 
 ### Stacks
 
-- API: Express 5
-- Database: sqlite3 / mysql2
-- Frontend: React 16.8.6 SPA, built with Babel on the client
+> API: Express 5\
+> Database: sqlite3 / mysql2\
+> Frontend: React 16.8.6 SPA, built with Babel on the client
 
 ### Global
 
@@ -22,7 +22,7 @@
 
 ### Backend
 
-- Path: `src/persistence`, `src/routes`
+> Path: `src/persistence`, `src/routes`
 
 - No input validation
 - No error handling: needs middleware and a logger
@@ -44,7 +44,7 @@
 
 ### Frontend
 
-- Path: `src/static`
+> Path: `src/static`
 
 - Dependencies imported as JS files instead of proper dependency management in `package.json`
 - Runs an outdated React version, v16.8.6 instead of v19.2
