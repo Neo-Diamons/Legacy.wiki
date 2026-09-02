@@ -1,2 +1,2 @@
-- [[Sprint-1-–-Foundation-&-Architecture|Sprint 1 – Foundation & Architecture]]
-  - [[Code-Review|Code Review of getting-started-app]]
+- [[Sprint 1 – Foundation & Architecture]]
+  - [[Code Review]]
