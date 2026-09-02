@@ -22,6 +22,7 @@ We keep the two database but used with interface.
 ### 5. Establish a working end-to-end application flow;
 All route will be blocked by default if the user isn't authenticated, except auth route.
 A docker compose will be set-up as production environment that allow to easily deploy or test locally.
+Every backend/database error would be correctly handled by the frontend so that the whole application is not blocked when a single request returns a 500 error 
 
 
 ### 6. Introduce the foundations of your event-driven architecture;
