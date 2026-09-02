@@ -54,7 +54,8 @@ Pin Node and npm via `engines` in `package.json` and an `.nvmrc`.
 
 ### 4. Define and implement your target architecture;
 The target architecture is a **frontend/backend separation** with event-driven communication.
-see full description in the page [Architecture](https://github.com/EpitechPGE45-2026/G-ING-900-PAR-9-1-legacy-9/wiki/Sprint-1-%E2%80%93-Architecture)
+
+See full description in the page [Architecture](https://github.com/EpitechPGE45-2026/G-ING-900-PAR-9-1-legacy-9/wiki/Sprint-1-%E2%80%93-Architecture)
 
  
 
