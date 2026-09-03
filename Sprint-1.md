@@ -43,6 +43,6 @@ Events are named in PascalCase and past tense. Frontend and backend communicate 
 
 ## 7. Establish the CI and quality processes
 
-GitHub Actions runs on every pull request: install, type-check, lint, test, coverage, app build, Docker build. `main` is protected, review is required, and deploy artifacts are built on merge to `main`.
+GitHub Actions runs on every pull request: install, type-check, format check, lint, test, coverage, app build, Docker build. `main` is protected, review is required, and deploy artifacts are built on merge to `main`.
 
 See [[CI & Quality]].

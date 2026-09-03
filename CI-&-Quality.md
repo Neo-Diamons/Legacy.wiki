@@ -14,19 +14,22 @@ Every Pull Request triggers the following checks:
 2. **Type checking**
    Run the TypeScript compiler to detect type errors before merging.
 
-3. **Linting**
-   Run the configured linter to detect code-quality and consistency issues.
+3. **Formatting**
+   Run Prettier in check mode to verify the code matches the agreed style.
 
-4. **Unit tests**
+4. **Linting**
+   Run ESLint to detect code-quality and consistency issues.
+
+5. **Unit tests**
    Execute the automated unit tests covering the application's business logic.
 
-5. **Code coverage**
+6. **Code coverage**
    Measure test coverage and verify that the project reaches the defined coverage threshold.
 
-6. **Application build**
+7. **Application build**
    Build the application to ensure that the source code can be successfully compiled and packaged.
 
-7. **Docker image build**
+8. **Docker image build**
    Build the Docker image to verify that the application can be containerized successfully.
 
 If one of these steps fails, the CI pipeline is considered failed and the Pull Request must be fixed before it can be merged.
@@ -37,11 +40,11 @@ The project uses a quality gate to ensure that code meets the team's minimum qua
 
 A Pull Request must:
 
-- pass the complete CI pipeline
+- pass TypeScript type checking
+- pass the formatting check (Prettier)
+- pass linting without errors (ESLint)
 - pass all unit tests
 - meet the defined code coverage threshold
-- pass linting without errors
-- pass TypeScript type checking
 - build the application successfully
 - build the Docker image successfully
 - receive at least two code review approvals
@@ -67,40 +70,23 @@ The standard development workflow is:
 ```
 Feature branch
       ↓
-Development
+Commit & push
       ↓
-Push
-      ↓
-Pull Request
+Pull Request into dev
       ↓
 Automated CI
       ↓
 Code Review
       ↓
-Approval
+Two approvals
       ↓
 Merge into dev
       ↓
-Release Pull Request into main
+Release Pull Request from dev into main
 ```
 
 This workflow ensures that code is tested and reviewed before being integrated into a protected branch.
 
 ## Definition of Done
 
-A User Story involving code is considered technically complete only when:
-
-- the implementation is completed
-- appropriate unit tests have been added
-- the required coverage level is reached
-- the CI pipeline passes
-- the code has been reviewed through a Pull Request
-- at least two developers have approved the Pull Request
-- the application and Docker image build successfully
-- relevant documentation has been updated
-
-## Sprint 1 Objective
-
-The objective of Sprint 1 is to establish the foundation of the project's quality process.
-
-At the end of the sprint, the team should have a working CI pipeline, defined quality rules, a Pull Request workflow, and a clear Definition of Done that will be used throughout the remaining sprints.
+The Definition of Done that gates every code change is defined in [[Development Conventions]].
