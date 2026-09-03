@@ -8,7 +8,7 @@ TypeScript on both frontend and backend. No plain JavaScript in application code
 - Other branches follow `<type>/<kebab-description>` — e.g. `feat/auth-guard`, `fix/todo-404`. `type` matches the Conventional Commits set (`feat`, `fix`, `chore`, `docs`, `refactor`, `test`, `ci`).
 
 **Commits**
-[Conventional Commits](<https://www.conventionalcommits.org/en/v1.0.0/>), format `type(scope): summary`.
+[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), format `type(scope): summary`.
 Scopes: `api`, `web`, `db`, `ci`, `docker`, `docs`.
 Example: `feat(api): add authentication guard`
 
@@ -19,8 +19,8 @@ Example: `feat(api): add authentication guard`
 - Merge strategy is merge commit; branches are deleted after merge.
 
 **Formatting & linting**
-- [Prettier](<https://prettier.io/>): tabs, single quotes, no trailing comma, print width 100.
-- [ESLint](<https://eslint.org/>) flat config: `@eslint/js` + `typescript-eslint` recommended + React plugin, with `eslint-config-prettier` last so Prettier owns formatting.
+- [Prettier](https://prettier.io/): tabs, single quotes, no trailing comma, print width 100.
+- [ESLint](https://eslint.org/) flat config: `@eslint/js` + `typescript-eslint` recommended + React plugin, with `eslint-config-prettier` last so Prettier owns formatting.
 - `no-unused-vars` as error, `^_` prefix ignored.
 - Scripts: `npm run lint` (`prettier --check . && eslint .`) and `npm run format` (`prettier --write .`).
 

@@ -1,12 +1,14 @@
-## Code review of [getting-started-app](<https://github.com/docker/getting-started-app>)
+# Code Review
 
-### Stacks
+Code review of the existing [getting-started-app](https://github.com/docker/getting-started-app).
+
+## Stack
 
 > API: Express 5\
 > Database: sqlite3 / mysql2\
 > Frontend: React 16.8.6 SPA, built with Babel on the client
 
-### Global
+## Global
 
 - Same environment for development and production
 - Frontend and backend not separated: the client must update the app even when only the API changed
@@ -21,7 +23,7 @@
 - No continuous integration or deployment (CI/CD), no Dockerfile, no compose — only a base `.dockerignore`
 - CommonJS modules: codebase uses CJS, not ESM.
 
-### Backend
+## Backend
 
 > Path: `src/persistence`, `src/routes`
 
@@ -45,7 +47,7 @@
 - Missing a `getItem`: cannot fetch a single item without querying the whole DB
 - Table created without a primary key
 
-### Frontend
+## Frontend
 
 > Path: `src/static`
 

@@ -1,6 +1,6 @@
-## Foundation & Architecture
+# Sprint 1 – Foundation & Architecture
 
-### 1. Understand the existing application;
+## 1. Understand the existing application
 
 **Stack found**
 Express 5 API, sqlite3 / mysql2, React 16.8.6 SPA built with Babel on the client. CommonJS, untyped, no code-quality tooling, no CI/CD.
@@ -8,11 +8,10 @@ Express 5 API, sqlite3 / mysql2, React 16.8.6 SPA built with Babel on the client
 **Code Review**
 See the full [[Code Review]] of the existing application.
 
-
-### 2. Turn the requirements into a usable backlog;
+## 2. Turn the requirements into a usable backlog
 
 **Backlog**
-Requirements and [[Code Review]] findings are broken into user stories on the [GitHub Project board](<https://github.com/orgs/EpitechPGE45-2026/projects/7>).
+Requirements and [[Code Review]] findings are broken into user stories on the [GitHub Project board](https://github.com/orgs/EpitechPGE45-2026/projects/7).
 
 **Prioritisation**
 Every item is ranked with MoSCoW (Must / Should / Could / Would).
@@ -20,26 +19,30 @@ Every item is ranked with MoSCoW (Must / Should / Could / Would).
 **Sizing**
 Every item carries a size estimate (XS–XL) before it is picked up.
 
+## 3. Establish your development conventions
 
-### 3. Establish your development conventions;
 TypeScript everywhere, Conventional Commits, a `dev`/`main` branch model, pull requests reviewed by two developers, Prettier + ESLint, and a shared Definition of Done.
+
 See [[Development Conventions]].
 
+## 4. Define and implement your target architecture
 
-### 4. Define and implement your target architecture;
 Frontend/backend separation with event-driven communication. The backend (Node + Hono) is the authority layer; the React frontend has no direct database access. MySQL is the primary database with SQLite as fallback.
+
 See [[Architecture]].
 
+## 5. Establish a working end to end application flow
 
-### 5. Establish a working end-to-end application flow;
 Routes are auth-guarded by default, a Docker Compose stack provides the production environment, the frontend handles every backend/database error, and the user/task data models are complete but simple.
+
 See [[Establish a working end to end application flow]].
 
+## 6. Introduce the foundations of your event-driven architecture
 
-### 6. Introduce the foundations of your event-driven architecture;
 Events are named in PascalCase and past tense. Frontend and backend communicate over a WebSocket, sending every change as an event so the client never has to poll the backend.
 
+## 7. Establish the CI and quality processes
 
-### 7. Establish the CI and quality processes;
 GitHub Actions runs on every pull request: install, type-check, lint, test, coverage, app build, Docker build. `main` is protected, review is required, and deploy artifacts are built on merge to `main`.
+
 See [[CI & Quality]].

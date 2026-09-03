@@ -2,7 +2,7 @@
 
 The project uses **GitHub Actions** to automatically verify the quality and integrity of the application on every Pull Request.
 
-The CI pipeline is designed to detect errors as early as possible and prevent invalid code from being merged into the main branch.
+The CI pipeline is designed to detect errors as early as possible and prevent invalid code from being merged into a protected branch.
 
 ## CI Pipeline
 
@@ -37,14 +37,14 @@ The project uses a quality gate to ensure that code meets the team's minimum qua
 
 A Pull Request must:
 
-* pass the complete CI pipeline;
-* pass all unit tests;
-* meet the defined code coverage threshold;
-* pass linting without errors;
-* pass TypeScript type checking;
-* build the application successfully;
-* build the Docker image successfully;
-* receive at least one code review approval.
+- pass the complete CI pipeline
+- pass all unit tests
+- meet the defined code coverage threshold
+- pass linting without errors
+- pass TypeScript type checking
+- build the application successfully
+- build the Docker image successfully
+- receive at least two code review approvals
 
 The exact coverage threshold and quality rules are defined as part of the project's development conventions.
 
@@ -52,18 +52,19 @@ The exact coverage threshold and quality rules are defined as part of the projec
 
 To maintain a controlled integration process:
 
-* Direct pushes to `main` are prohibited.
-* Every change must be submitted through a Pull Request.
-* Pull Requests must be reviewed by at least one other team member.
-* The CI pipeline must pass before merging.
-* Review comments must be resolved before merging.
-* Small and focused Pull Requests are preferred over large changes.
+- Direct pushes to `dev` and `main` are prohibited
+- Every change is submitted as a Pull Request to `dev`
+- `main` is updated only through a Pull Request from `dev`
+- Pull Requests must be reviewed and approved by at least two other developers
+- The CI pipeline must pass before merging
+- Review comments must be resolved before merging
+- Small and focused Pull Requests are preferred over large changes
 
 ## Development Workflow
 
 The standard development workflow is:
 
-```text
+```
 Feature branch
       ↓
 Development
@@ -78,23 +79,25 @@ Code Review
       ↓
 Approval
       ↓
-Merge into main
+Merge into dev
+      ↓
+Release Pull Request into main
 ```
 
-This workflow ensures that code is tested and reviewed before being integrated into the main branch.
+This workflow ensures that code is tested and reviewed before being integrated into a protected branch.
 
 ## Definition of Done
 
 A User Story involving code is considered technically complete only when:
 
-* the implementation is completed;
-* appropriate unit tests have been added;
-* the required coverage level is reached;
-* the CI pipeline passes;
-* the code has been reviewed through a Pull Request;
-* at least one team member has approved the Pull Request;
-* the application and Docker image build successfully;
-* relevant documentation has been updated.
+- the implementation is completed
+- appropriate unit tests have been added
+- the required coverage level is reached
+- the CI pipeline passes
+- the code has been reviewed through a Pull Request
+- at least two developers have approved the Pull Request
+- the application and Docker image build successfully
+- relevant documentation has been updated
 
 ## Sprint 1 Objective
 

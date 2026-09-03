@@ -1,11 +1,17 @@
-## Secure Routes
-All route will be blocked by default if the user isn't authenticated, except auth route.
+# Establish a Working End to End Application Flow
 
-## Production environnment
-A docker compose will be set-up as production environment that allow to easily deploy or test locally.
+## Secure Routes
+
+All routes are blocked by default when the user is not authenticated, except the auth routes.
+
+## Production Environment
+
+A Docker Compose stack is set up as the production environment, so the application can be deployed or tested locally with a single command.
 
 ## Error Handling
-Every backend/database error would be correctly handled by the frontend so that the whole application is not blocked when a single request returns a 500 error
+
+Every backend/database error is handled by the frontend, so the whole application is not blocked when a single request returns a 500.
 
 ## Complete Data Models
-The data models for users and tasks will be complete and simple so it is easy to identify specific users or objects to track errors or bugs.
+
+The user and task data models are complete but simple, so specific users or objects are easy to identify when tracking errors or bugs.
