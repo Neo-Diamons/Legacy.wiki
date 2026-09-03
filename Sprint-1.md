@@ -1,5 +1,8 @@
 # Sprint 1 – Foundation & Architecture
 
+- Product Owner: Djelou Daryl
+- Scrum Master: Huré Romain
+
 ## 1. Understand the existing application
 
 **Stack found**
