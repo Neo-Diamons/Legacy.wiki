@@ -2,7 +2,7 @@
 
 The target architecture is a **frontend/backend separation** with event-driven communication.
 
-- The frontend and backend exchange every piece of state as an event over a persistent WebSocket connection, in both directions.
+- The frontend and backend exchange live state as events over a persistent WebSocket connection, in both directions. A small REST API covers auth, the initial data load and non-real-time operations — see [[Event-Driven Architecture]].
 - MySQL is the primary database, with SQLite as a drop-in fallback, as in the original application. The user and task models are reworked to be complete and consistent (see [[Code Review]]).
 - Dependencies are managed by npm.
 
@@ -18,8 +18,8 @@ flowchart LR
 
 The backend is the **authority layer**. It:
 
-- Runs a WebSocket event manager as the single channel for client communication
-- Authenticates and authorizes every incoming event; all routes except authentication are protected by default (see [[Establish a working end to end application flow]])
+- Runs a WebSocket event manager as the primary channel for client communication, plus a small REST API for auth and non-real-time operations
+- Authenticates and authorizes every incoming event and request; all routes except authentication are protected by default (see [[Establish a working end to end application flow]])
 - Validates every payload before acting on it
 - Owns a database abstraction layer that exposes one interface over both MySQL and SQLite
 
@@ -37,23 +37,4 @@ The frontend is the user interface layer. It:
 
 ## Events
 
-Events are named in PascalCase and past tense — e.g. `TaskCreated`, `TaskCompleted`. The rationale is on the [[Sprint 1]] page, step 6.
-
-A typical round-trip:
-
-```mermaid
-sequenceDiagram
-    participant U as User
-    participant FE as Frontend
-    participant BE as Backend
-    participant DB as Database
-    U->>FE: action
-    FE->>BE: command event (WebSocket)
-    BE->>BE: authenticate & authorize
-    BE->>BE: validate payload
-    BE->>DB: apply change (abstraction layer)
-    BE-->>FE: broadcast resulting event
-    Note over FE: every subscribed client updates its UI
-```
-
-Because clients react to broadcast events, they never poll the backend for changes.
+Live communication is event-driven: command events go client to backend, domain events are broadcast backend to clients, and clients render from the events they receive instead of polling. Naming convention, event kinds and the request round-trip are on the [[Event-Driven Architecture]] page.

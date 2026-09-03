@@ -39,7 +39,9 @@ See [[Establish a working end to end application flow]].
 
 ## 6. Introduce the foundations of your event-driven architecture
 
-Events are named in PascalCase and past tense. Frontend and backend communicate over a WebSocket, sending every change as an event so the client never has to poll the backend.
+Live state flows over a WebSocket as PascalCase, past-tense events, so the client never polls the backend; a small REST API stays for auth and non-real-time calls.
+
+See [[Event-Driven Architecture]].
 
 ## 7. Establish the CI and quality processes
 

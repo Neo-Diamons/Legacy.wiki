@@ -2,5 +2,6 @@
   - [[Code Review]]
   - [[Development Conventions]]
   - [[Architecture]]
+  - [[Event-Driven Architecture]]
   - [[Establish a working end to end application flow]]
   - [[CI & Quality]]
