@@ -33,7 +33,7 @@ See [[Architecture]].
 
 ## 5. Establish a working end to end application flow
 
-Routes are auth-guarded by default, a Docker Compose stack provides the production environment, the frontend handles every backend/database error, and the user/task data models are complete but simple.
+One vertical slice — sign in, load the task list, create a task that appears live on every client — runs through every layer. Routes are auth-guarded by default, a Docker Compose stack provides the production environment, the frontend handles every backend/database error non-blockingly, and the user/task models are small but owned.
 
 See [[Establish a working end to end application flow]].
 
