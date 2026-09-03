@@ -1,2 +1,6 @@
-- [[Sprint 1 – Foundation & Architecture]]
+- [[Sprint 1]]
   - [[Code Review]]
+  - [[Development Conventions]]
+  - [[Architecture]]
+  - [[Establish a working end to end application flow]]
+  - [[CI & Quality]]
