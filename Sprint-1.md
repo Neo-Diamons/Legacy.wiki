@@ -2,6 +2,7 @@
 
 - Product Owner: Djelou Daryl
 - Scrum Master: Huré Romain
+- Developers: Moine Hugo, Metz-Dubois Corentin, Boufadel Chaadi, Utard Evan
 
 ## 1. Understand the existing application
 
