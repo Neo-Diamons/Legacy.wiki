@@ -67,22 +67,15 @@ To maintain a controlled integration process:
 
 The standard development workflow is:
 
-```
-Feature branch
-      ↓
-Commit & push
-      ↓
-Pull Request into dev
-      ↓
-Automated CI
-      ↓
-Code Review
-      ↓
-Two approvals
-      ↓
-Merge into dev
-      ↓
-Release Pull Request from dev into main
+```mermaid
+flowchart TD
+    A[Feature branch] --> B[Commit & push]
+    B --> C[Pull Request into dev]
+    C --> D[Automated CI]
+    D --> E[Code Review]
+    E --> F[Two approvals]
+    F --> G[Merge into dev]
+    G --> H[Release Pull Request from dev into main]
 ```
 
 This workflow ensures that code is tested and reviewed before being integrated into a protected branch.
