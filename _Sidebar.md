@@ -16,6 +16,3 @@
   - [[Error handling without blocking the UI]]
   - [[Move to TypeScript with Prettier ESLint and a pinned toolchain]]
   - [[Use Vite as the frontend build tool]]
-
-
-  
