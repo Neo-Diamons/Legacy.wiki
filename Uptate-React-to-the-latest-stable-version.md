@@ -1,4 +1,4 @@
-# Keep React, upgrade from 16.8.6 to the latest stable version
+# Uptate React to the latest stable version
 
 **Status.** Not validated.
 
