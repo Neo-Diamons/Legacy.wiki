@@ -1,4 +1,4 @@
-# Split the codebase into a separate frontend and backend
+# Split into frontend and backend
 
 **Status.** Not validated.
 

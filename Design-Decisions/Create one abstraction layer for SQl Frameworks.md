@@ -1,4 +1,4 @@
-# Collapse `mysql.js` and `sqlite.js` into one abstraction layer
+# Create one abstraction layer for SQl Frameworks
 
 **Status.** Not validated.
 

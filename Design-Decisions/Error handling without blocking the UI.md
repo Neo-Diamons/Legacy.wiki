@@ -1,4 +1,4 @@
-# One error shape, handled without blocking the UI
+# Error handling without blocking the UI
 
 **Status.** Not validated.
 
