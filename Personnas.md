@@ -13,7 +13,7 @@
     * Difficulté à savoir quelle tâche traiter en premier
     * Outils trop complexes
 
-Sarah, _31 ans_
+### Sarah, _31 ans_
 * Sexe : Femme
 * Profession : Cheffe de projet digital
 * Objectif : Suivre l’avancement de plusieurs projets et coordonner les tâches de son équipe.
@@ -29,7 +29,7 @@ Sarah, _31 ans_
     * Retards difficiles à détecter
     * Communication dispersée entre plusieurs outils
 
-Lucas, _21 ans_
+### Lucas, _21 ans_
 * Sexe : Homme
 * Profession : Étudiant
 * Objectif : Organiser ses travaux universitaires, projets de groupe et deadlines.
