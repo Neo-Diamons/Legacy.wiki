@@ -1,7 +1,5 @@
 # Replace Express with Hono (TypeScript)
 
-Part of [[Design Decisions]].
-
 **Decision.** The backend is Node.js + [Hono](https://hono.dev/) in TypeScript, replacing the Express 5 API.
 
 **Why.**

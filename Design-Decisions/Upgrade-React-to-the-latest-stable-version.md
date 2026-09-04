@@ -1,7 +1,5 @@
 # Keep React, upgrade from 16.8.6 to the latest stable version
 
-Part of [[Design Decisions]].
-
 **Decision.** The frontend stays React, moved off 16.8.6 to the current stable release. Dependencies move into `package.json`, a real build replaces the in-browser Babel transform.
 
 **Why.** The review's complaint was never "React" — it was *how* it was used: an outdated version, no build step, no minification, dependencies imported as raw `<script>` files, vendored CSS committed as raw files, a dead memoization dependency, and `item ${item.completed && 'completed'}` rendering `item false` ([[Code Review]] → Frontend).

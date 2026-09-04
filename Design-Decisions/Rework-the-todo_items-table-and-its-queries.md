@@ -1,7 +1,5 @@
 # Rework the `todo_items` table and its queries
 
-Part of [[Design Decisions]].
-
 **Decision.** The table gets a real primary key. `updateItem` / `deleteItem` check the row exists and return 404 when it does not. `getItems` has an explicit order. A `getItem` is added. Inputs are trimmed and length-capped before they reach the database.
 
 **Why.** All direct [[Code Review]] → Backend / Frontend findings:

@@ -1,7 +1,5 @@
 # Move the code to TypeScript, add Prettier and ESLint, pin the toolchain
 
-Part of [[Design Decisions]].
-
 **Decision.** Application code is TypeScript on both sides — no plain JavaScript. Prettier owns formatting (tabs, single quotes, no trailing comma, width 100). ESLint runs a flat config with `eslint-config-prettier` last so the two never conflict. Node and npm versions are pinned via `engines` in `package.json` and an `.nvmrc`. See [[Development Conventions]].
 
 **Why.** [[Code Review]] → Global: the codebase is untyped, has no code-quality tooling, and pins no Node/npm version — which the review calls out as "undefined behaviour in untested environments". It also uses CommonJS modules throughout.
