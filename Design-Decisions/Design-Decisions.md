@@ -20,3 +20,4 @@ Each decision page has four parts:
 - [[Rework the todo_items table and its queries]]
 - [[One error shape handled without blocking the UI]]
 - [[Move to TypeScript with Prettier ESLint and a pinned toolchain]]
+- [[Add Prometheus Grafana observability to the event-driven architecture]]
