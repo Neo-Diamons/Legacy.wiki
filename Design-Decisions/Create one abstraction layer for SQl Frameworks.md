@@ -1,6 +1,6 @@
 # Create one abstraction layer for SQl Frameworks
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** The original duplicates every query across `src/persistence/mysql.js` and `src/persistence/sqlite.js`, the same logic written twice and kept in sync by hand, and wraps every driver call in a manual `new Promise` the review flags as replaceable by the driver's own Promise API ([[Code Review]] → stack, Backend). Decision: MySQL stays the primary database and SQLite the drop-in fallback, but both sit behind a single database interface instead of two parallel files.
 

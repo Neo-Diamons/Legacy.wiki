@@ -1,6 +1,6 @@
 # Replace Express with Hono (TypeScript)
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** The original backend is an untyped Express 5 API in JavaScript with no CORS, secure headers, body-limit or payload validation ([[Code Review]] → Global, Backend). Decision: Node.js + [Hono](https://hono.dev/) in TypeScript.
 

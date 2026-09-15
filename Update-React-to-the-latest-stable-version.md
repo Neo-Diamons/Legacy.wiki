@@ -1,6 +1,6 @@
 # Update React to the latest stable version
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** The review's complaint was never "React", it was *how* it was used: an EOL version (16.8.6), no build step, no minification, dependencies imported as raw `<script>` files, vendored CSS committed raw, a dead memoization dependency, and `item ${item.completed && 'completed'}` rendering `item false` ([[Code Review]] → Frontend). Decision: stay on React, move off 16.8.6 to the current stable release, dependencies into `package.json`, a real build (see [[Use Vite as the frontend build tool]]) in place of the in-browser Babel transform.
 

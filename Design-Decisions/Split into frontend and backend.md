@@ -1,6 +1,6 @@
 # Split into frontend and backend
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** The original is one Express app that also serves the React client, so frontend and backend are not separated and the client has to be rebuilt and redeployed even when only the API changed ([[Code Review]] → Global). Decision: two independent codebases (frontend, backend).
 

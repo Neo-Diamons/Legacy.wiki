@@ -1,6 +1,6 @@
 # Rework the `todo_items` table and its queries
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** All direct [[Code Review]] → Backend / Frontend findings:
 

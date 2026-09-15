@@ -1,6 +1,6 @@
 # Error handling without blocking the UI
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** [[Code Review]] findings: the backend has no error-handling middleware and exposes stack traces to the client; the frontend's `fetch` calls have no `catch` or `result.ok` check, so any failure leaves the UI stuck on the loading state or with a locked form. Decision: every API error response uses one shape, `{ code, message }`; stack traces are no longer sent to the client; on the frontend every `fetch` checks `result.ok` and has a `catch`, and a failed call shows an error in that view while leaving the rest of the app usable.
 

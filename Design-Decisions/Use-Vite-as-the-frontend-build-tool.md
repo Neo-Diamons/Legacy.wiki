@@ -1,6 +1,6 @@
 # Use Vite as the frontend build tool
 
-**Status.** Not validated.
+**Status.** Validated.
 
 **Context.** [[Update React to the latest stable version]] calls for a "real build" to replace the in-browser Babel `<script type="text/babel">` transform and the raw `<script>` imports of the original, which also has no minification and no production bundle: it is a dev-only setup ([[Code Review]] → Frontend). Decision: use [Vite](https://vite.dev/) for the frontend build, covering both environments:
 
