@@ -11,13 +11,13 @@ Each decision page has four parts:
 
 ## Decisions
 
-- [[Split the codebase into a separate frontend and backend]]
+- [[Split into frontend and backend]]
 - [[Replace Express with Hono]]
-- [[Update React to the latest stable version]]
+- [[Upgrade React to the latest stable version]]
 - [[Use Vite as the frontend build tool]]
 - [[Replace the REST routes with a WebSocket event channel]]
-- [[Collapse mysql.js and sqlite.js into one abstraction layer]]
-- [[Rework the todo_items table and its queries]]
-- [[One error shape handled without blocking the UI]]
+- [[Create one abstraction layer for SQl Frameworks]]
+- [[Rework data structure]]
+- [[Error handling without blocking the UI]]
 - [[Move to TypeScript with Prettier ESLint and a pinned toolchain]]
 - [[Add Prometheus Grafana observability to the event-driven architecture]]
