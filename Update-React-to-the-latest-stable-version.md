@@ -1,4 +1,4 @@
-# Uptate React to the latest stable version
+# Update React to the latest stable version
 
 **Status.** Not validated.
 
