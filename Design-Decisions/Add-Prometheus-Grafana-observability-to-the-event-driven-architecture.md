@@ -1,6 +1,6 @@
 # Add Prometheus + Grafana observability to the event-driven architecture
 
-**Status.** Proposed.
+**Status.** Validated.
 
 **Context.** New requirement announced at the first intermediate jury defense (2026-09-15): given the mandatory event-driven architecture, an observability solution must be in place by the final jury defense, demonstrable live and backed by its own ADR. A further requirement will be added at the end of the next intermediate defense. Decision: [Prometheus](https://prometheus.io/) for metrics collection/storage and [Grafana](https://grafana.com/) for dashboards, instrumented on the Hono backend via a metrics middleware plugin (e.g. [`hono-prometheus`](https://github.com/honojs/middleware/tree/main/packages/prometheus)) exposing a `/metrics` endpoint that Prometheus scrapes.
 
