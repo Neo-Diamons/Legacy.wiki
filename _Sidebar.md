@@ -9,7 +9,7 @@
 - [[Design Decisions]]
   - [[Split into frontend and backend]]
   - [[Replace Express with Hono]]
-  - [[Upgrade React to the latest stable version]]
+  - [[Update React to the latest stable version]]
   - [[Replace the REST routes with a WebSocket event channel]]
   - [[Create one abstraction layer for SQl Frameworks]]
   - [[Rework data structure]]

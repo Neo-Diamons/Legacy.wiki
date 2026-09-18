@@ -13,7 +13,7 @@ Each decision page has four parts:
 
 - [[Split into frontend and backend]]
 - [[Replace Express with Hono]]
-- [[Upgrade React to the latest stable version]]
+- [[Update React to the latest stable version]]
 - [[Use Vite as the frontend build tool]]
 - [[Replace the REST routes with a WebSocket event channel]]
 - [[Create one abstraction layer for SQl Frameworks]]
