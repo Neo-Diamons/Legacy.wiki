@@ -14,3 +14,5 @@
 - A build or type-check step is now required everywhere plain `node file.js` used to work.
 - Type definitions for the drivers and older deps are sometimes missing or wrong.
 - Lint and format config is one more thing to agree on and maintain.
+
+**Alternative.** Keep plain JavaScript and add only JSDoc types checked via `tsc --checkJs`: catches some type errors without a build step or full rewrite, but weaker guarantees than real TypeScript and does not by itself fix the missing lint/format/version-pinning tooling.

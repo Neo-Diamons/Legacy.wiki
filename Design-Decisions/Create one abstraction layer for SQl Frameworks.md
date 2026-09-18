@@ -13,3 +13,5 @@
 - The interface has to be wide enough for both drivers, so a feature specific to one is awkward to expose.
 - One more abstraction layer between the routes and the database.
 - Risk of the abstraction leaking dialect differences (types, `RETURNING`, autoincrement) if it is not designed carefully.
+
+**Alternative.** An ORM/query builder (e.g. [Prisma](https://www.prisma.io/), [Drizzle](https://orm.drizzle.team/)) instead of a hand-written interface: dialect differences and typing are handled by the tool, less code to maintain, but pulls in a new dependency and abstraction the team would have to learn on top of the rewrite already underway.

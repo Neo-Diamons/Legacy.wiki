@@ -15,3 +15,5 @@
 - Two more services to run, configure and keep healthy (Prometheus + Grafana), adding operational surface to a student-project-scale stack.
 - Metrics-only observability doesn't cover tracing or structured logs; if the jury expects end-to-end request tracing across the event-driven flow, this alone may not suffice.
 - Dashboard/alert definitions are extra artifacts to build and maintain, on top of the ADR itself.
+
+**Alternative.** [Grafana Loki](https://grafana.com/oss/loki/) + [OpenTelemetry](https://opentelemetry.io/) for logs and traces instead of pull-based metrics: gives request-level tracing across the event-driven flow, closer to what the jury might expect for "observability", but a heavier stack to stand up and instrument than one Hono metrics middleware and a `/metrics` endpoint.

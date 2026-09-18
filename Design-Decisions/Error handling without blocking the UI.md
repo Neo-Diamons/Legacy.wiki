@@ -14,3 +14,5 @@
 - Every route has to map its errors into the common shape, including third-party and middleware errors.
 - A fixed shape is less expressive than per-endpoint error detail; extra context goes in `message` or needs a later extension.
 - Per-view error UI is more frontend work than a single global error banner.
+
+**Alternative.** A single global error banner/boundary instead of per-view handling: much less frontend work, but any failed call freezes the rest of the app behind a generic message, which is the exact problem the review flagged.

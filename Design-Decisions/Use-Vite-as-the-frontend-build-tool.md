@@ -22,3 +22,5 @@ Scope: Vite and Vitest cover the frontend only. The backend has no bundler and i
 - Two test runners in the repo (Vitest frontend, Jest backend): two configs and two sets of conventions to hold in your head.
 - Vite and Vitest release fast and occasionally ship breaking changes between majors.
 - `dev` uses native ESM while `prod` bundles with Rollup, so in rare cases a bug shows in only one of the two modes.
+
+**Alternative.** [webpack](https://webpack.js.org/) (via Create React App or a custom config) instead of Vite: more mature and heavily documented for React, but slower dev-server startup/HMR and more config to hand-write for the same `.tsx` + test-runner setup Vite gives close to zero-config.

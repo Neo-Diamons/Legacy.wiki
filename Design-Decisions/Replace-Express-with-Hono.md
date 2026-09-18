@@ -14,3 +14,5 @@
 - Smaller ecosystem and community than Express: fewer ready-made integrations and answers.
 - The team has to learn a new framework, however close the API.
 - Some Express-only middleware has no direct Hono equivalent and would need porting.
+
+**Alternative.** Keep Express, add TypeScript types (`@types/express`) plus `cors`, `helmet` and a validation library (e.g. `zod`) by hand: larger ecosystem and no new framework to learn, but closes the review's gaps as bolted-on middleware instead of first-party, typed building blocks.

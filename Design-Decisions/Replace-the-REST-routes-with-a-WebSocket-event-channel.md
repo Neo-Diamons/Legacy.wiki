@@ -13,3 +13,5 @@
 - Connection lifecycle (reconnect, backoff, re-subscribe) is a real fixed cost to build and test.
 - Two transports to reason about instead of one.
 - WebSocket state is harder to debug, cache and load-balance than plain HTTP.
+
+**Alternative.** Server-Sent Events (SSE) for server-to-client push, REST kept for mutations: one-way and simpler than a full WebSocket (no reconnect/subscribe protocol to design both ways), but cannot carry client-to-server events over the same channel, so it fits push-only updates worse than the bidirectional event flow this ADR targets.

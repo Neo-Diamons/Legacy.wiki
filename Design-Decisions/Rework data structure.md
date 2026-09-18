@@ -21,3 +21,5 @@ Decision: the table gets a real primary key; `updateItem` / `deleteItem` check t
 - Existence checks add a read before each update/delete, or a reliance on affected-row counts.
 - Input caps are a product decision (what limit?) now baked into the schema and validation.
 - Slightly more query code and tests than the original's minimal set.
+
+**Alternative.** Keep the existing table as-is and enforce id existence, ordering and input limits only in the application layer, above the query functions: avoids a schema change on the table, but leaves the underlying data model without a primary key, which the review flags directly and which a future migration would still have to fix.
